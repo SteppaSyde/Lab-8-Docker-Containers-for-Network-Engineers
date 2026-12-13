@@ -1,0 +1,2 @@
+Docker build output will be recorded here when the image is built:
+docker build -t sdn-fastapi-backup:lab8 . | tee data/docker_build.txt

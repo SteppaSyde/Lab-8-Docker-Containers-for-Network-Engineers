@@ -1,0 +1,2 @@
+Docker run output will be recorded here when the container is started:
+docker run -d --name sdn-lab8 -p 8000:8000 sdn-fastapi-backup:lab8

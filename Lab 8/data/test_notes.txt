@@ -1,0 +1,19 @@
+Lab 8 Docker Testing
+
+Health endpoint:
+GET /health
+Expected result: HTTP 200
+
+Joke endpoint:
+POST /joke
+Expected result: HTTP 200 with valid token
+
+Authentication:
+POST /joke without token
+Expected result: HTTP 401
+
+Docker container:
+sdn-lab8
+
+Application port:
+8000
